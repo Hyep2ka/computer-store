@@ -1,0 +1,31 @@
+.popup-decorator {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: rgba(0,0,0,0.75);
+  padding: 10px 16px;
+  border-radius: 8px;
+  color: white;
+  z-index: 1000;
+  animation: fadeInOut 3s ease forwards;
+}
+
+.popup-icon {
+  font-size: 18px;
+}
+.popup-icon.success {
+  color: #4caf50;
+}
+.popup-icon.error {
+  color: #f44336;
+}
+
+.popup-close {
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+}

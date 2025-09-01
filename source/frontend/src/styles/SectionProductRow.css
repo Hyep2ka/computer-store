@@ -1,0 +1,37 @@
+.section-product-row {
+  margin: 30px 0;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  padding: 0 10px;
+}
+
+.section-header h2 {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #333;
+}
+
+.see-all-button {
+  background: none;
+  border: none;
+  color: #007bff;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.see-all-button:hover {
+  color: #0056b3;
+}
+
+.product-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 16px;
+  padding: 0 10px;
+}
